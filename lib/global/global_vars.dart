@@ -1,0 +1,16 @@
+import 'package:geocoding/geocoding.dart';
+import 'package:geolocator/geolocator.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+Position? position;
+List<Placemark>? placeMark;
+String fullAddress = '';
+LocationSettings locationSettings = LocationSettings(
+  accuracy: LocationAccuracy.high,
+  distanceFilter: 0,
+);
+SharedPreferences? sharedPreferences;
+String previousRiderEarnings = "";
+String previousSellerEarnings = "";
+String orderTotalAmount = "";
+String amountChargedPerDelivery = "4";
